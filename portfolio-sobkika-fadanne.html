@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sobkika Fadanné, développeur web indépendant au Tchad. Création de sites web, boutiques en ligne et maintenance.">
+<title>Sobkika Fadanné | Développeur Web indépendant</title>
+<style>
+:root{--navy:#101b35;--gold:#d8ad55;--ink:#182238;--muted:#64708a;--light:#f5f7fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #07112630}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0}
+.brand{font-weight:800;font-size:19px}.brand span{color:var(--gold)}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.links a:hover{color:var(--gold)}
+.hero{background:linear-gradient(130deg,#101b35 0%,#1c3158 100%);color:white;padding:88px 0 82px}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:35px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:15px 0 18px}
+.hero p{font-size:18px;color:#e0e6f2;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 20px;border-radius:8px;font-weight:700;background:var(--gold);color:#171f30}
+.btn.secondary{border:1px solid #ffffff70;background:transparent;color:white}
+.hero-card{border:1px solid #ffffff35;border-radius:18px;padding:28px;background:#ffffff0d}
+.hero-card strong{display:block;font-size:19px;margin-bottom:8px}.hero-card p{font-size:14px;margin:0;color:#d7deed}
+section{padding:72px 0}.section-head{max-width:650px;margin-bottom:32px}h2{font-size:32px;margin:0 0 10px;color:var(--navy)}.lead{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--light);padding:25px;border-radius:14px;border:1px solid #e8ecf4}
+.card .symbol{font-size:26px}.card h3{margin:12px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:15px}
+.about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.note{border-left:4px solid var(--gold);padding:18px 20px;background:white;border-radius:0 10px 10px 0;color:var(--muted)}
+.project{border:1px solid #e8ecf4;border-radius:14px;padding:25px}.project small{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.project h3{color:var(--navy);margin:9px 0}.project p{color:var(--muted)}
+.contact{background:var(--navy);color:white}.contact h2{color:white}.contact .lead{color:#d7deed}.contact-box{margin-top:25px;padding:25px;border:1px solid #ffffff35;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+footer{background:#0a1225;color:#c5ccda;padding:22px 0;font-size:13px;text-align:center}
+@media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{padding:65px 0}.links{gap:12px}.links a{font-size:13px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#accueil">SOBKIKA <span>FADANNÉ</span></a>
+<div class="links"><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid">
+<div><div class="eyebrow">Développeur web indépendant · Tchad</div>
+<h1>Je transforme vos idées en solutions web professionnelles.</h1>
+<p>Je vous accompagne dans la création de votre présence en ligne avec des sites web modernes, adaptés aux téléphones et faciles à consulter.</p>
+<div class="actions"><a class="btn" href="https://wa.me/23568391220" target="_blank" rel="noopener">Discuter sur WhatsApp</a><a class="btn secondary" href="#services">Découvrir mes services</a></div></div>
+<div class="hero-card"><strong>Un site web à votre image</strong><p>Présentez votre activité, vos services et vos coordonnées à vos clients, partout et à tout moment.</p></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Ce que je propose</div><h2>Mes services</h2><p class="lead">Des solutions adaptées aux entrepreneurs, commerces, associations et organisations.</p></div>
+<div class="cards">
+<article class="card"><div class="symbol">✦</div><h3>Sites vitrines</h3><p>Un site professionnel pour présenter votre activité, vos services et vos coordonnées.</p></article>
+<article class="card"><div class="symbol">▣</div><h3>Boutiques en ligne</h3><p>Une vitrine pour présenter vos produits et faciliter les demandes de commande.</p></article>
+<article class="card"><div class="symbol">⚙</div><h3>Maintenance et assistance</h3><p>Mise à jour du contenu, corrections et accompagnement pour garder votre site à jour.</p></article>
+</div></div></section>
+<section class="about" id="apropos"><div class="wrap about-grid">
+<div><div class="eyebrow">À propos</div><h2>Un partenaire pour votre présence en ligne</h2><p>Je suis Sobkika Fadanné, développeur web indépendant. Mon objectif est de rendre les outils numériques plus accessibles aux activités et organisations au Tchad.</p><p>Chaque projet commence par l'écoute de vos besoins afin de proposer une solution claire, utile et adaptée à votre budget.</p></div>
+<div class="note">Vous avez une idée de site web ? Parlons de votre projet. Nous pouvons commencer par définir ensemble les pages, les fonctionnalités et le budget.</div>
+</div></section>
+<section id="realisations"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>Une réalisation en démonstration</h2><p class="lead">Exemple de travail de présentation web.</p></div>
+<div class="project"><small>Projet de démonstration</small><h3>Site bilingue du Conseil provincial du Mayo-Kebbi Ouest</h3><p>Maquette de présentation en français et en arabe, réalisée à titre de démonstration. Ce projet n'est pas un site officiel publié ou approuvé par le Conseil.</p></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Contact</div><h2>Parlons de votre projet</h2><p class="lead">Écrivez-moi directement sur WhatsApp pour présenter votre besoin et demander un devis.</p>
+<div class="contact-box"><div><strong>Sobkika Fadanné</strong><br><span>WhatsApp : +235 68 39 12 20</span></div><a class="btn" href="https://wa.me/23568391220" target="_blank" rel="noopener">M'envoyer un message</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Sobkika Fadanné · Développeur Web indépendant · Tchad</div></footer>
+</body></html>
