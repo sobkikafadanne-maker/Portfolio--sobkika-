@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sobkika Fadanné, développeur web indépendant au Tchad. Création de sites web professionnels, boutiques en ligne et maintenance.">
+<title>Sobkika Fadanné | Développeur web indépendant</title>
+<style>
+:root{--navy:#101b35;--gold:#d8ad55;--ink:#182238;--muted:#64708a;--light:#f5f7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #07112630}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0}
+#language{padding:8px 10px;border-radius:7px;border:1px solid #d8ad55;background:#fff;color:#101b35;font-weight:700}
+.brand{font-weight:800;font-size:19px}.brand span{color:var(--gold)}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.links a:hover{color:var(--gold)}
+.hero{background:linear-gradient(130deg,#101b35 0%,#1c3158 100%);color:white;padding:88px 0 82px}.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:35px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:15px 0 18px}.hero p{font-size:18px;color:#e0e6f2;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 20px;border-radius:8px;font-weight:700;background:var(--gold);color:#171f30}
+.btn.secondary{border:1px solid #ffffff70;background:transparent;color:white}
+.hero-card{border:1px solid #ffffff35;border-radius:18px;padding:28px;background:#ffffff0d}.hero-card strong{display:block;font-size:19px;margin-bottom:8px}.hero-card p{font-size:14px;margin:0;color:#d7deed}
+section{padding:72px 0}.section-head{max-width:650px;margin-bottom:32px}h2{font-size:32px;margin:0 0 10px;color:var(--navy)}.lead{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--light);padding:0 0 25px;border-radius:14px;border:1px solid #e8ecf4;overflow:hidden}.card img{display:block;width:100%;height:185px;object-fit:cover}.card-content{padding:0 22px}.card .symbol{font-size:26px;margin-top:15px}
+.card .symbol{font-size:26px}.card h3{margin:12px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:15px}
+.about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.note{border-left:4px solid var(--gold);padding:18px 20px;background:white;border-radius:0 10px 10px 0;color:var(--muted)}.about-photo{width:100%;height:330px;object-fit:cover;border-radius:16px;box-shadow:0 12px 30px #101b3520}.project img{width:100%;max-height:360px;object-fit:cover;border-radius:10px;margin:12px 0}
+.project{border:1px solid #e8ecf4;border-radius:14px;padding:25px}.project small{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1px}.project h3{color:var(--navy);margin:9px 0}.project p{color:var(--muted)}
+.contact{background:var(--navy);color:white}.contact h2{color:white}.contact .lead{color:#d7deed}
+.contact-box{margin-top:25px;padding:25px;border:1px solid #ffffff35;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+footer{background:#0a1225;color:#c5ccda;padding:22px 0;font-size:13px;text-align:center}
+@media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.card img{height:210px}.about-photo{height:250px}.hero{padding:65px 0}.links{gap:12px}.links a{font-size:13px}section{padding:55px 0}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="#accueil">SOBKIKA <span>FADANNÉ</span></a>
+<div class="links"><a href="#accueil" data-i="navHome">Accueil</a><a href="#services" data-i="navServices">Services</a><a href="#realisations" data-i="navProjects">Réalisations</a><a href="#apropos" data-i="navAbout">À propos</a><a href="#contact" data-i="navContact">Contact</a>
+<select id="language" aria-label="Choisir la langue"><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option></select></div></nav></div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid"><div><div class="eyebrow" data-i="eyebrow">Développeur web indépendant · Tchad</div>
+<h1 data-i="heroTitle">Je transforme vos idées en solutions web professionnelles.</h1>
+<p data-i="heroText">Je vous accompagne dans la création de votre présence en ligne grâce à des sites web modernes, adaptés aux téléphones et aux ordinateurs, et faciles à utiliser.</p>
+<div class="actions"><a class="btn" href="https://wa.me/23568391220" target="_blank" rel="noopener" data-i="heroCta">Discutons de votre projet sur WhatsApp</a><a class="btn secondary" href="#services" data-i="heroMore">Découvrir mes services</a></div></div>
+<div class="hero-card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85" alt="Espace de travail de développement web" style="width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:18px"><strong data-i="heroCardTitle">Un site web à votre image</strong><p data-i="heroCardText">Présentez votre activité, vos services et vos coordonnées à vos clients, où qu'ils se trouvent et à tout moment.</p></div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow" data-i="servicesEyebrow">Ce que je propose</div><h2 data-i="servicesTitle">Mes services</h2><p class="lead" data-i="servicesLead">Des solutions adaptées aux entrepreneurs, aux commerces, aux associations et aux organisations.</p></div>
+<div class="cards"><article class="card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Exemple de site vitrine sur écran"><div class="card-content"><div class="symbol">✦</div><h3 data-i="service1">Sites vitrines</h3><p data-i="service1Text">Un site professionnel pour présenter votre activité, vos services et vos coordonnées.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85" alt="Paiement et commerce en ligne"><div class="card-content"><div class="symbol">▣</div><h3 data-i="service2">Boutiques en ligne</h3><p data-i="service2Text">Une boutique en ligne pour présenter vos produits et faciliter les demandes de renseignements et les commandes.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Assistance et travail numérique"><div class="card-content"><div class="symbol">⚙</div><h3 data-i="service3">Maintenance et assistance</h3><p data-i="service3Text">Mise à jour des contenus, corrections et accompagnement pour assurer le bon fonctionnement de votre site.</p></div></article></div></div></section>
+<section class="about" id="apropos"><div class="wrap about-grid"><div><div class="eyebrow" data-i="aboutEyebrow">À propos</div><h2 data-i="aboutTitle">Un partenaire pour votre présence en ligne</h2>
+<p data-i="aboutText1">Je suis Sobkika Fadanné, développeur web indépendant. Mon objectif est de rendre les outils numériques plus accessibles aux entreprises et aux organisations au Tchad.</p>
+<p data-i="aboutText2">Chaque projet commence par une écoute attentive de vos besoins. Nous définissons ensemble vos objectifs afin de vous proposer une solution claire, utile et adaptée à votre budget.</p></div>
+<div><img class="about-photo" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Collaboration autour d’un projet numérique"><div class="note" data-i="aboutNote">Vous avez une idée de site web ? Parlons-en. Nous définirons ensemble les pages nécessaires, les fonctionnalités souhaitées et le budget à prévoir.</div></div></div></section>
+<section id="realisations"><div class="wrap"><div class="section-head"><div class="eyebrow" data-i="portfolioEyebrow">Portfolio</div><h2 data-i="projectTitle">Projet présenté à titre de démonstration</h2><p class="lead" data-i="projectLead">Un exemple de conception de site web institutionnel.</p></div>
+<div class="project"><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200&q=85" alt="Aperçu illustratif d’un site web sur ordinateur"><small data-i="projectTag">Projet de démonstration</small><h3 data-i="mkoTitle">Site bilingue du Conseil provincial du Mayo-Kebbi Ouest</h3>
+<p data-i="mkoText">Maquette de présentation en français et en arabe, réalisée à titre de démonstration. Il ne s'agit pas d'un site officiel et ce projet n'a pas été approuvé par le Conseil provincial.</p></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow" data-i="contactEyebrow">Contact</div><h2 data-i="contactTitle">Parlons de votre projet</h2><p class="lead" data-i="contactText">Écrivez-moi directement sur WhatsApp pour me présenter votre besoin et demander un devis personnalisé.</p>
+<div class="contact-box"><div><strong>Sobkika Fadanné</strong><br><span><span data-i="whatsappLabel">WhatsApp :</span> +235 68 39 12 20</span></div><a class="btn" href="https://wa.me/23568391220" target="_blank" rel="noopener" data-i="contactButton">M'envoyer un message</a></div></div></section>
+</main><footer><div class="wrap">© 2026 Sobkika Fadanné · <span data-i="footerRole">Développeur web indépendant</span> · <span data-i="footerCountry">Tchad</span></div></footer>
+
+<script>
+const languageText={
+en:{
+navHome:"Home",navServices:"Services",navProjects:"Projects",navAbout:"About",navContact:"Contact",aboutEyebrow:"About",contactEyebrow:"Contact",whatsappLabel:"WhatsApp:",footerRole:"Independent web developer",footerCountry:"Chad",
+eyebrow:"Independent web developer · Chad",heroTitle:"I turn your ideas into professional web solutions.",
+heroText:"I help you build your online presence with modern websites that work well on phones and computers and are easy to use.",
+heroCta:"Discuss your project on WhatsApp",heroMore:"Explore my services",heroCardTitle:"A website that reflects your identity",
+heroCardText:"Present your activity, services and contact details to customers, wherever they are.",
+servicesEyebrow:"What I offer",servicesTitle:"My services",servicesLead:"Solutions for entrepreneurs, shops, associations and organizations.",
+service1:"Business websites",service1Text:"A professional website to present your activity, services and contact details.",
+service2:"Online stores",service2Text:"An online store to showcase products and make enquiries and orders easier.",
+service3:"Maintenance and support",service3Text:"Content updates, fixes and support to keep your website working properly.",
+aboutEyebrow:"About",aboutTitle:"A partner for your online presence",
+aboutText1:"I am Sobkika Fadanné, an independent web developer. My goal is to make digital tools more accessible to businesses and organizations in Chad.",
+aboutText2:"Every project starts by listening carefully to your needs. Together, we define your goals and choose a clear, useful solution that fits your budget.",
+aboutNote:"Have a website idea? Let's talk. We will define the pages, features and budget together.",
+portfolioEyebrow:"Portfolio",projectTitle:"Project shown for demonstration",projectLead:"An example of an institutional website concept.",
+projectTag:"Demonstration project",mkoTitle:"Bilingual website for the Mayo-Kebbi Ouest Provincial Council",
+mkoText:"A presentation mock-up in French and Arabic, created for demonstration purposes. It is not an official website and has not been approved by the Provincial Council.",
+contactTitle:"Let's discuss your project",contactText:"Message me on WhatsApp to explain what you need and request a custom quote.",contactButton:"Send me a message"
+},
+ar:{
+navHome:"الرئيسية",navServices:"الخدمات",navProjects:"الأعمال",navAbout:"نبذة عني",navContact:"اتصل بي",aboutEyebrow:"نبذة عني",contactEyebrow:"اتصل بي",whatsappLabel:"واتساب:",footerRole:"مطور ويب مستقل",footerCountry:"تشاد",
+eyebrow:"مطور ويب مستقل · تشاد",heroTitle:"أحوّل أفكاركم إلى حلول ويب احترافية.",
+heroText:"أساعدكم على بناء حضوركم على الإنترنت من خلال مواقع حديثة تعمل على الهواتف والحواسيب وسهلة الاستخدام.",
+heroCta:"ناقش مشروعك عبر واتساب",heroMore:"اكتشف خدماتي",heroCardTitle:"موقع يعكس هويتك",
+heroCardText:"اعرض نشاطك وخدماتك وبيانات الاتصال لعملائك أينما كانوا.",
+servicesEyebrow:"ما أقدمه",servicesTitle:"خدماتي",servicesLead:"حلول لأصحاب المشاريع والمتاجر والجمعيات والمنظمات.",
+service1:"مواقع تعريفية",service1Text:"موقع احترافي للتعريف بنشاطك وخدماتك وبيانات الاتصال.",
+service2:"متاجر إلكترونية",service2Text:"متجر إلكتروني لعرض المنتجات وتسهيل الاستفسارات والطلبات.",
+service3:"الصيانة والدعم",service3Text:"تحديث المحتوى وإصلاح المشكلات وتقديم الدعم لضمان عمل موقعك بشكل جيد.",
+aboutEyebrow:"نبذة عني",aboutTitle:"شريكك في بناء حضورك على الإنترنت",
+aboutText1:"أنا سوبيكيـكا فاداني، مطور ويب مستقل. هدفي جعل الأدوات الرقمية أكثر سهولة للشركات والمنظمات في تشاد.",
+aboutText2:"يبدأ كل مشروع بالاستماع إلى احتياجاتك. نحدد أهدافك معاً ونختار حلاً واضحاً ومفيداً يناسب ميزانيتك.",
+aboutNote:"هل لديك فكرة لموقع؟ لنتحدث عنها ونحدد الصفحات والوظائف والميزانية معاً.",
+portfolioEyebrow:"معرض الأعمال",projectTitle:"مشروع معروض لغرض تجريبي",projectLead:"مثال على تصور موقع لمؤسسة.",
+projectTag:"مشروع تجريبي",mkoTitle:"موقع ثنائي اللغة للمجلس الإقليمي لمايو كيبي الغربية",
+mkoText:"نموذج تعريفي باللغتين الفرنسية والعربية لأغراض العرض فقط. ليس موقعاً رسمياً ولم تتم الموافقة عليه من المجلس الإقليمي.",
+contactTitle:"لنتحدث عن مشروعك",contactText:"راسلني مباشرة عبر واتساب لشرح احتياجاتك وطلب عرض سعر مخصص.",contactButton:"أرسل لي رسالة"
+}};
+const langSelect=document.getElementById("language");
+function changeLanguage(lang){
+ if(lang==="fr"){location.reload();return;}
+ document.querySelectorAll("[data-i]").forEach(el=>{const key=el.dataset.i;if(languageText[lang][key])el.textContent=languageText[lang][key];});
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+}
+langSelect.addEventListener("change",e=>changeLanguage(e.target.value));
+</script>
+
+</body></html>
